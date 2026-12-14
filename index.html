@@ -3063,6 +3063,7 @@ An idea pops into your head.  You look up and see Vince getting to his seat.  He
   &lt;div style=&quot;text-align: center;&quot;&gt;
     @@.special-transition;&lt;&lt;link &quot;Activate symbol&quot;&gt;&gt;
       &lt;&lt;set $sticky_notes++&gt;&gt;
+      &lt;&lt;set $landing = $progress&gt;&gt;
       &lt;&lt;goto &quot;Sticky-note checker&quot;&gt;&gt;
     &lt;&lt;/link&gt;&gt;@@
   &lt;/div&gt;
@@ -3139,7 +3140,7 @@ An idea pops into your head.  You look up and see Vince getting to his seat.  He
     &lt;/div&gt;
   &lt;&lt;/if&gt;&gt;
 &lt;&lt;/nobr&gt;&gt;
-&lt;&lt;include $progress&gt;&gt;</tw-passagedata><tw-passagedata pid="56" name="3-4" tags="" position="725,725" size="100,100">&lt;h2&gt;&lt;&lt;= $symbol_selection&gt;&gt;&lt;/h2&gt;
+&lt;&lt;include $landing&gt;&gt;</tw-passagedata><tw-passagedata pid="56" name="3-4" tags="" position="725,725" size="100,100">&lt;h2&gt;&lt;&lt;= $symbol_selection&gt;&gt;&lt;/h2&gt;
 &lt;&lt;switch $symbol_selection&gt;&gt; \
   &lt;&lt;case &quot;Crescendo&quot;&gt;&gt; \
   The moderate amount of classroom conversation begins to slowly grow in volume.  The voices get louder, the bustling of student seats and binders clatter noisily.  Mr. Coop is startled by the sound and gives his class a sharp look.
@@ -3379,6 +3380,7 @@ Piecing together some more of the clues, you discuss some of the ways you can us
   &lt;div style=&quot;text-align: center;&quot;&gt;
     @@.special-transition;&lt;&lt;link &quot;Activate symbol&quot;&gt;&gt;
       &lt;&lt;set $sticky_notes++&gt;&gt;
+      &lt;&lt;set $landing = &quot;4-3&quot;&gt;&gt;
       &lt;&lt;goto &quot;Sticky-note checker&quot;&gt;&gt;
     &lt;&lt;/link&gt;&gt;@@
   &lt;/div&gt;
